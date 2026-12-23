@@ -5,19 +5,19 @@
             @collapse="(isCollapsed, type) => collapseHandle(isCollapsed, type)" breakpoint="md">
             <div class="sidebar-brand">
                 <div class="sidebar-brand-main">
-                    <img class="sidebar-brand-logo" src="{{ .base_path }}assets/logo.jpg" alt="Xray-Aimili">
-                    <div class="sidebar-brand-name">Xray-Aimili</div>
+                    <img class="sidebar-brand-logo" src="{{ .base_path }}assets/logo.jpg" alt="NexRay-Admin">
+                    <div class="sidebar-brand-name">NexRay-Admin</div>
                 </div>
                 <div class="sidebar-brand-actions">
-                    <a-button size="small" icon="github" @click.stop="openLink('https://github.com/Aimilibot/X-MILI')">Github</a-button>
-                    <a-button size="small" @click.stop="openLink('https://t.me/arestemple')">
+                    <a-button size="small" icon="global" @click.stop="openLink('http://www.loglife.cn')">码上生活</a-button>
+                    <!-- <a-button size="small" @click.stop="openLink('https://t.me/arestemple')">
                         <span class="sidebar-telegram-icon" aria-hidden="true">
                             <svg viewBox="0 0 24 24" focusable="false">
                                 <path d="M21.8 4.4 18.5 20c-.2.9-.8 1.1-1.6.7l-5-3.7-2.4 2.3c-.3.3-.5.5-1 .5l.4-5.1 9.3-8.4c.4-.4-.1-.6-.6-.2L6.1 13.3 1.2 11.8c-1-.3-1-1 .2-1.5L20.5 3c.9-.3 1.6.2 1.3 1.4Z"></path>
                             </svg>
                         </span>
                         Telegram
-                    </a-button>
+                    </a-button> -->
                 </div>
             </div>
             <a-menu :theme="themeSwitcher.currentTheme" mode="inline" :selected-keys="activeTab"
